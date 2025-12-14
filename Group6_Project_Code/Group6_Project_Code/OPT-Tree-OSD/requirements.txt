@@ -1,0 +1,60 @@
+# ============================================
+# OPT-Tree 项目依赖
+# ============================================
+
+# ========== 核心必需库 ==========
+# PyTorch (根据你的 CUDA 版本选择，这里是 CUDA 11.8)
+# 如果没有 CUDA，使用: pip install torch torchvision torchaudio
+torch==2.0.1+cu118
+torchvision==0.15.2+cu118
+torchaudio==2.0.2+cu118
+
+# Transformers 和相关库
+transformers==4.41.0
+huggingface-hub==0.36.0
+safetensors==0.6.2
+tokenizers==0.19.1
+sentencepiece==0.1.99
+
+# ========== 评估和数据处理 ==========
+# FastChat - 用于评估和对话模板
+fschat==0.2.31
+
+# 数据集处理
+datasets==4.4.1
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==22.0.0
+
+# ========== 工具库 ==========
+# 进度条
+tqdm==4.67.1
+
+# 唯一ID生成
+shortuuid==1.0.13
+
+# 可视化（用于绘制结果图表）
+matplotlib==3.10.7
+
+# ========== 可选库（根据需要） ==========
+# 如果使用分布式训练
+accelerate==0.21.0
+
+# 如果使用 Web 界面
+# gradio==3.50.2
+
+# 如果使用 API 客户端
+# openai==0.28.0
+# anthropic==0.5.0
+
+# ========== 安装说明 ==========
+# 1. 如果有 CUDA 11.8，直接安装：
+#    pip install -r requirements.txt
+#
+# 2. 如果没有 CUDA 或版本不同，先安装 PyTorch：
+#    pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#    然后安装其他依赖：
+#    pip install transformers==4.41.0 huggingface-hub==0.36.0 fschat==0.2.31 datasets==4.4.1 tqdm shortuuid matplotlib numpy pandas pyarrow safetensors tokenizers sentencepiece
+#
+# 3. 完全复现环境（包含所有依赖）：
+#    pip install -r requirements_full.txt
